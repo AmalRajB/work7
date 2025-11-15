@@ -1,0 +1,22 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.productlisth1{
+    font-size: 2em;
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin: 20px;
+
+}
+.search{
+    width: 300px;
+    border-radius: 10px;
+    border: 3px solid black;
+}
+table{
+    margin-left: 50px;
+}

@@ -1,0 +1,26 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 15px;
+}
+form input{
+    width:300px;
+    margin: 10px;
+}
+.additemh1{
+    font-size: 2em;
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin: 20px;
+
+}
+.edititemh1{
+    font-size: 2em;
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin: 20px;
+}
